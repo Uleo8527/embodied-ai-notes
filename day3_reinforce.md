@@ -65,6 +65,7 @@ episode 0-800:    R 10 → 74    缓慢爬坡：瞎选 → 摸到门道
 episode 900-1100: 117 → 325    加速期，R 首次冲到 500（ep1050）
 episode 1300:     平均 436 → 跨过达标线 ✅
 episode 1400 后:  满屏 R=500，平均峰值 485.1
+[{"type":"attachment","data":{"uri":"c:\\Users\\20136\\.trae-cn\\attachments\\a94ff1c7-44cf-478c-b91d-6f8c2c3233b9_03f13e66-ce1e-4ecb-bcc5-93191d626563_image.png","filename":"image.png"}}]
 ```
 
 - R=500 = 活满 500 步、truncated=True——"被截断的胜利"（呼应 1.4 满分结局）；
