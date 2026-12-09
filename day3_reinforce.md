@@ -28,7 +28,7 @@ loss = − Σ log_prob × R
 
 ## 三、实现过程（02 号 notebook）
 
-### 采集一局（新概念 3 个）
+### 采集一局
 
 ```python
 policy = nn.Sequential(nn.Linear(4,64), nn.Tanh(), nn.Linear(64,2))
